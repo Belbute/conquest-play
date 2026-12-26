@@ -1,6 +1,6 @@
 # Conquest
 
-A strategy board game for 2 to 4 players: take every capital and hold them.
+A strategy board game for 2 to 4 players: take every capital.
 
 Play: https://belbute.github.io/conquest-play/
 
