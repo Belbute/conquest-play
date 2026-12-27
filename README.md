@@ -1,4 +1,4 @@
-# Conquest
+# Crow & Crown
 
 A strategy board game for 2 to 4 players: take every capital.
 
